@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "2026 Lectures"
+title: "2026 課程講座"
 description: >
-  Lecture notes and videos for Missing Semester, MIT IAP 2026.
+  遺失的一學期（MIT IAP 2026）的課程講義與影片。
 permalink: /2026/
 phony: true
 ---
@@ -16,9 +16,9 @@ phony: true
         {% if lecture.ready %}
           <a href="{{ lecture.url }}">{{ lecture.title }}</a>
         {% elsif lecture.noclass %}
-          {{ lecture.title }} [no class]
+          {{ lecture.title }} [停課]
         {% else %}
-          {{ lecture.title }} [coming soon]
+          {{ lecture.title }} [即將推出]
         {% endif %}
         {% if lecture.details %}
           <br>

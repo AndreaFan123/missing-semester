@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Past Offerings
+title: 歷年課程
 description: >
-  Find all past offerings of Missing Semester.
+  查看 Missing Semester 歷年開課內容。
 ---
 
 {% comment %} pop to remove default "posts" collection {% endcomment %}
@@ -10,11 +10,11 @@ description: >
 <ul>
 {% for collection in sorted_collections %}
     {% if forloop.index == 1 %}
-        <li><a href="/">{{ collection.label }}</a> (current)</li>
+        <li><a href="/">{{ collection.label }}</a>（目前）</li>
     {% else %}
         <li><a href="/{{ collection.label }}/">{{ collection.label }}</a></li>
     {% endif %}
 {% endfor %}
 </ul>
 
-Each year's lectures are fully self-contained. We recommend starting with the most recent version of the material. There is variation in the topics covered year to year, so we continue to host notes and videos for earlier versions of this course.
+每一年的課程內容都是完整獨立的。我們建議你從最新版教材開始學習。由於每年涵蓋的主題會有些差異，因此我們仍持續提供這門課較早版本的講義與影片。

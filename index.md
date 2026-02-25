@@ -1,47 +1,42 @@
 ---
 layout: page
-title: The Missing Semester of Your CS Education
+title: 你的電腦科學教育中遺漏的一學期
 description: >
-  Master powerful tools that will make you a more productive computer scientist and programmer.
+  精通強大的工具，讓你成為更高效的電腦科學家與程式設計師。
 subtitle: IAP 2026
 nositetitle: true
 ---
 
-Classes teach you all about advanced topics within CS, from operating systems
-to machine learning, but there's one critical subject that's rarely covered,
-and is instead left to students to figure out on their own: proficiency with
-their tools. We'll teach you how to master the command-line, use a powerful
-text editor, use fancy features of version control systems, and much more!
+課堂會教你許多電腦科學的進階主題，從作業系統到機器學習都有，
+但有一個關鍵主題卻很少被涵蓋，通常是留給學生自己摸索：
+那就是熟練使用各種工具。我們會教你如何精通命令列、
+使用強大的文字編輯器、善用版本控制系統的進階功能，還有更多內容！
 
-Students spend hundreds of hours using these tools over the course of their
-education (and thousands over their career), so it makes sense to make the
-experience as fluid and frictionless as possible. Mastering these tools not
-only enables you to spend less time on figuring out how to bend your tools to
-your will, but it also lets you solve problems that would previously seem
-impossibly complex.
+學生在求學期間會花上數百小時使用這些工具（整個職涯更可能上千小時），
+因此讓使用體驗盡可能順暢無阻是非常值得的。熟練這些工具不只能讓你
+少花時間摸索「怎麼讓工具照你的方式工作」，也能讓你解決以前看起來
+幾乎不可能完成的複雜問題。
 
-These days, many aspects of software engineering are also in flux
-through the introduction of AI-enabled and AI-enhanced tools and
-workflows. When used appropriately and with awareness of their
-shortcomings, these can often provide significant benefits to
-CS practitioners and are thus worth developing working knowledge of.
-Since AI is a cross-functional enabling technology, there is not a
-standalone AI lecture; we've instead folded the use of the latest
-applicable AI tools and techniques into each lecture directly.
+近年來，隨著 AI 驅動與 AI 強化工具、工作流程的導入，
+軟體工程的許多面向也正在快速變化。只要在了解其限制的前提下
+恰當使用，這些工具通常能為電腦科學實務工作者帶來顯著效益，
+因此很值得培養實際操作能力。由於 AI 是跨領域的賦能技術，
+我們不會另外開一堂獨立的 AI 課程；而是把最新、適用的
+AI 工具與技巧直接整合到每一堂課中。
 
-Read about the [motivation behind this class](/about/).
+歡迎閱讀這門課的[開課動機](/about/)。
 
 {% comment %}
-# Registration
+# 報名
 
-Sign up for the IAP 2026 class by filling out this [registration form](https://forms.gle/j2wMzi7qeiZmzEWy9).
+填寫這份[報名表](https://forms.gle/j2wMzi7qeiZmzEWy9)，即可報名 IAP 2026 課程。
 {% endcomment %}
 
-# Schedule
+# 課程時程
 
 {% comment %}
-**Lecture**: [35-225](https://whereis.mit.edu/?go=35), 1:30--2:30pm (_exception_: 3--4pm on Friday 1/16)<br>
-**Discussion**: [OSSU Discord](https://ossu.dev/#community) (use `#missing-semester-forum` like you would use Piazza, and `#missing-semester` to chat with the class/instructors)
+**Lecture**: [35-225](https://whereis.mit.edu/?go=35), 1:30--2:30pm（_例外_：1/16 週五為 3--4pm）<br>
+**Discussion**: [OSSU Discord](https://ossu.dev/#community)（`#missing-semester-forum` 可當作 Piazza 使用，`#missing-semester` 可和課程同學／講師聊天）
 {% endcomment %}
 
 <ul>
@@ -53,7 +48,7 @@ Sign up for the IAP 2026 class by filling out this [registration form](https://f
         {% if lecture.ready %}
             <a href="{{ lecture.url }}">{{ lecture.title }}</a>
         {% else %}
-            {{ lecture.title }} {% if lecture.noclass %}[no class]{% endif %}
+            {{ lecture.title }} {% if lecture.noclass %}[停課]{% endif %}
         {% endif %}
         </li>
     {% endif %}
@@ -61,77 +56,75 @@ Sign up for the IAP 2026 class by filling out this [registration form](https://f
 </ul>
 
 {% comment %}
-Lecture videos will be made available to MIT students immediately after lecture (via Panopto). The system has a limitation that only those with an MIT Kerberos can access the raw lecture videos. We are working on editing lecture videos and uploading them to YouTube. A couple have been uploaded already; we expect the rest to be uploaded by mid-February.
+Lecture 影片會在課後立即提供給 MIT 學生（透過 Panopto）。系統有個限制：只有擁有 MIT Kerberos 帳號的人能存取原始課程影片。我們正在剪輯課程影片並上傳到 YouTube。目前已有幾支上線；其餘預計會在二月中前上傳完成。
 
-If you can't wait until January 2026, you can also take a look at the lectures
-from the [previous offering of the course](/2020/), which covers many of the
-same topics.
+如果你不想等到 2026 年 1 月，也可以先看看這門課
+[上一屆](/2020/)的內容，涵蓋了許多相同主題。
 {% endcomment %}
 
-You can view lecture videos on [YouTube](https://www.youtube.com/playlist?list=PLyzOVJj3bHQunmnnTXrNbZnBaCA-ieK4L).
+你可以在 [YouTube](https://www.youtube.com/playlist?list=PLyzOVJj3bHQunmnnTXrNbZnBaCA-ieK4L) 觀看課程影片。
 
-You can discuss the course in the [OSSU Discord](https://ossu.dev/#community) (use `#missing-semester-forum` like you would use Piazza, and `#missing-semester` to chat with the class/instructors).
+你可以在 [OSSU Discord](https://ossu.dev/#community) 討論這門課（`#missing-semester-forum` 可當作 Piazza 使用，`#missing-semester` 可和課程同學／講師聊天）。
 
-# About the class
+# 課程資訊
 
-**Staff**: This class is co-taught by [Anish](https://anish.io/), [Jon](https://thesquareplanet.com/), and [Jose](https://josejg.com/).<br>
-**Questions**: Email us at [missing-semester@mit.edu](mailto:missing-semester@mit.edu).
+**授課教師**：本課由 [Anish](https://anish.io/)、[Jon](https://thesquareplanet.com/)、與 [Jose](https://josejg.com/) 共同授課。<br>
+**聯絡方式**：如有問題，請寄信至 [missing-semester@mit.edu](mailto:missing-semester@mit.edu)。
 
-# Beyond MIT
+# MIT 以外
 
-We've also shared this class beyond MIT in the hopes that others may
-benefit from these resources. You can find posts and discussion on
+我們也把這門課分享給 MIT 之外的社群，希望更多人能
+受益於這些資源。你可以在以下平台看到相關貼文與討論：
 
- - Hacker News ([2026](https://news.ycombinator.com/item?id=47124171), [2020](https://news.ycombinator.com/item?id=22226380), [2019](https://news.ycombinator.com/item?id=19078281))
- - Lobsters ([2026](https://lobste.rs/s/q4ykw7/missing_semester_your_cs_education_2026), [2020](https://lobste.rs/s/ti1k98/missing_semester_your_cs_education_mit), [2019](https://lobste.rs/s/h6157x/mit_hacker_tools_lecture_series_on))
- - r/learnprogramming ([2026](https://www.reddit.com/r/learnprogramming/comments/1r93yk6/the_missing_semester_of_your_cs_education_2026/), [2020](https://www.reddit.com/r/learnprogramming/comments/eyagda/the_missing_semester_of_your_cs_education_mit/), [2019](https://www.reddit.com/r/learnprogramming/comments/an42uu/mit_hacker_tools_a_lecture_series_on_programmer/))
- - r/programming ([2020](https://www.reddit.com/r/programming/comments/eyagcd/the_missing_semester_of_your_cs_education_mit/), [2019](https://www.reddit.com/r/programming/comments/an3xki/mit_hacker_tools_a_lecture_series_on_programmer/))
- - X ([2026](https://x.com/anishathalye/status/2024521145777848588), [2020](https://twitter.com/jonhoo/status/1224383452591509507), [2019](https://x.com/jonhoo/status/1090323977766137858))
- - Bluesky ([2026](https://bsky.app/profile/jonhoo.eu/post/3mfa2bhyuj22i))
- - Mastodon ([2026](https://fosstodon.org/@jonhoo/116098318361854057))
- - LinkedIn ([2026](https://www.linkedin.com/posts/anishathalye_i-returned-to-mit-during-iap-january-term-activity-7430285026933522433-Ehr9))
- - YouTube ([2026](https://www.youtube.com/playlist?list=PLyzOVJj3bHQunmnnTXrNbZnBaCA-ieK4L), [2020](https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J), [2019](https://www.youtube.com/playlist?list=PLyzOVJj3bHQuiujH1lpn8cA9dsyulbYRv))
+ - Hacker News（[2026](https://news.ycombinator.com/item?id=47124171)、[2020](https://news.ycombinator.com/item?id=22226380)、[2019](https://news.ycombinator.com/item?id=19078281)）
+ - Lobsters（[2026](https://lobste.rs/s/q4ykw7/missing_semester_your_cs_education_2026)、[2020](https://lobste.rs/s/ti1k98/missing_semester_your_cs_education_mit)、[2019](https://lobste.rs/s/h6157x/mit_hacker_tools_lecture_series_on)）
+ - r/learnprogramming（[2026](https://www.reddit.com/r/learnprogramming/comments/1r93yk6/the_missing_semester_of_your_cs_education_2026/)、[2020](https://www.reddit.com/r/learnprogramming/comments/eyagda/the_missing_semester_of_your_cs_education_mit/)、[2019](https://www.reddit.com/r/learnprogramming/comments/an42uu/mit_hacker_tools_a_lecture_series_on_programmer/)）
+ - r/programming（[2020](https://www.reddit.com/r/programming/comments/eyagcd/the_missing_semester_of_your_cs_education_mit/)、[2019](https://www.reddit.com/r/programming/comments/an3xki/mit_hacker_tools_a_lecture_series_on_programmer/)）
+ - X（[2026](https://x.com/anishathalye/status/2024521145777848588)、[2020](https://twitter.com/jonhoo/status/1224383452591509507)、[2019](https://x.com/jonhoo/status/1090323977766137858)）
+ - Bluesky（[2026](https://bsky.app/profile/jonhoo.eu/post/3mfa2bhyuj22i)）
+ - Mastodon（[2026](https://fosstodon.org/@jonhoo/116098318361854057)）
+ - LinkedIn（[2026](https://www.linkedin.com/posts/anishathalye_i-returned-to-mit-during-iap-january-term-activity-7430285026933522433-Ehr9)）
+ - YouTube（[2026](https://www.youtube.com/playlist?list=PLyzOVJj3bHQunmnnTXrNbZnBaCA-ieK4L)、[2020](https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J)、[2019](https://www.youtube.com/playlist?list=PLyzOVJj3bHQuiujH1lpn8cA9dsyulbYRv)）
 
-# Translations
+# 翻譯版本
 
-{% comment %} keep these in alphabetical order {% endcomment %}
+{% comment %} 請依字母順序排列 {% endcomment %}
 
-- [Arabic](https://missing-semester-ar.github.io/)
-- [Bengali](https://missing-semester-bn.github.io/)
-- [Chinese (Simplified)](https://missing-semester-cn.github.io/)
-- [German](https://missing-semester-de.github.io/)
-- [Italian](https://missing-semester-it.github.io/)
-- [Japanese](https://missing-semester-jp.github.io/)
-- [Kannada](https://missing-semester-kn.github.io/)
-- [Korean](https://missing-semester-kr.github.io/)
-- [Persian](https://missing-semester-fa.github.io/)
-- [Portuguese](https://missing-semester-pt.github.io/)
-- [Russian](https://missing-semester-rus.github.io/)
-- [Serbian](https://netboxify.com/missing-semester/)
-- [Spanish](https://missing-semester-esp.github.io/)
-- [Thai](https://missing-semester-th.github.io/)
-- [Turkish](https://missing-semester-tr.github.io/)
-- [Vietnamese](https://missing-semester-vn.github.io/)
+- [阿拉伯文](https://missing-semester-ar.github.io/)
+- [孟加拉文](https://missing-semester-bn.github.io/)
+- [簡體中文](https://missing-semester-cn.github.io/)
+- [德文](https://missing-semester-de.github.io/)
+- [義大利文](https://missing-semester-it.github.io/)
+- [日文](https://missing-semester-jp.github.io/)
+- [康納達文](https://missing-semester-kn.github.io/)
+- [韓文](https://missing-semester-kr.github.io/)
+- [波斯文](https://missing-semester-fa.github.io/)
+- [葡萄牙文](https://missing-semester-pt.github.io/)
+- [俄文](https://missing-semester-rus.github.io/)
+- [塞爾維亞文](https://netboxify.com/missing-semester/)
+- [西班牙文](https://missing-semester-esp.github.io/)
+- [泰文](https://missing-semester-th.github.io/)
+- [土耳其文](https://missing-semester-tr.github.io/)
+- [越南文](https://missing-semester-vn.github.io/)
 
-Note: these are external links to community translations. We have not vetted
-them.
+註：以上為社群提供的外部翻譯連結，我們尚未逐一審核其內容。
 
-Have you created a translation of the course notes from this class? Submit a
-[pull request](https://github.com/missing-semester/missing-semester/pulls) so
-we can add it to the list!
+你有製作這門課講義的翻譯版本嗎？歡迎送出
+[pull request](https://github.com/missing-semester/missing-semester/pulls)，
+我們就能把它加入清單！
 
-## Acknowledgments
+## 致謝
 
 {% comment %}
-2026 acks; previous years' acks are on their respective pages
+2026 致謝；過往年度的致謝請見各年度頁面
 {% endcomment %}
 
-We thank Elaine Mello and [MIT Open Learning](https://openlearning.mit.edu/) for making it possible for us to record lecture videos. We thank Luis Turino / [SIPB](https://sipb.mit.edu/) for supporting this class as part of [SIPB IAP 2026](https://sipb.mit.edu/iap/).
+我們感謝 Elaine Mello 與 [MIT Open Learning](https://openlearning.mit.edu/)，讓我們能夠錄製課程影片。也感謝 Luis Turino 與 [SIPB](https://sipb.mit.edu/) 對這門課的支持，並將其納入 [SIPB IAP 2026](https://sipb.mit.edu/iap/) 的一部分。
 
 ---
 
 <div class="small center">
-<p><a href="https://github.com/missing-semester/missing-semester">Source code</a>.</p>
-<p>Licensed under CC BY-NC-SA.</p>
-<p>See <a href="/license/">here</a> for contribution &amp; translation guidelines.</p>
+<p><a href="https://github.com/missing-semester/missing-semester">原始碼</a>。</p>
+<p>採用 CC BY-NC-SA 授權。</p>
+<p>貢獻與翻譯指南請見<a href="/license/">此處</a>。</p>
 </div>
